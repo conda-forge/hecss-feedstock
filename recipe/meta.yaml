@@ -1,13 +1,13 @@
 {% set name = "hecss" %}
-{% set version = "0.5.0.2" %}
+{% set version = "0.7.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a42749a5a0c9f3297b4f94abf8c924deec46672c0376e4a04efe4d0e36cec60d
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: ba589bdc6c28872123d56491ae1d08b36193cc8e3f0e4977e687ab96185493e1
 
 build:
   noarch: python
